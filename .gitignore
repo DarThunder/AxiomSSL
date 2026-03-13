@@ -1,0 +1,7 @@
+build/
+experimental/
+savepoints/
+main.c
+.clangd
+perf.data
+perf.data.old
